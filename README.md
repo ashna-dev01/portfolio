@@ -3,7 +3,7 @@
 A personal developer portfolio website built to showcase my projects, technical skills, internship experience, education, and contact information in a clean and professional format.
 
 ## Live Website
-🔗 [View Portfolio](https://ashna-dev01.github.io/developer-portfolio/)
+🔗 [View Portfolio](https://ashna-dev01.github.io/portfolio/)
 
 ---
 
